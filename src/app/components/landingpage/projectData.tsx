@@ -101,6 +101,37 @@ const mapTechs = (techs: string[]) => {
 
 export const projects: Project[] = [
   {
+    slug: "nikxel",
+    categories: ["Fullstack", "Backend"],
+    title: "nikxel.ai",
+    tagline: "The context layer for AI-first companies",
+    description: "A local-first desktop companion for macOS and Windows that turns a company's meetings, WhatsApp, Gmail and ERP into shared context teams can ask, act on and hand over. Built with native Swift and Electron apps, an Express and PostgreSQL backend, and a Next.js website.",
+    tech: mapTechs(["Nextjs", "TypeScript", "PostgreSQL", "Express", "NodeJs", "Reactjs", "Tailwind"]),
+    link: "https://github.com/nikhildhanda04/nikxel",
+    live: "https://nikxel.ai/",
+    image: "/nikxel.jpeg",
+    isWorking: true,
+    timeline: "Jun 2026 - Present",
+    role: "Full Stack Developer",
+    team: "Solo",
+    features: [
+      { title: "Meeting Capture & Notes", description: "Records mic and system audio as separate tracks, transcribes them on-device with Whisper, and writes per-speaker minutes with decisions and action items." },
+      { title: "Chat That Takes Action", description: "Works across tasks, meetings, Gmail, Calendar, WhatsApp, Slack and the ERP, showing an Allow/Deny card before anything is changed or sent." },
+      { title: "Shared Team Context", description: "Teams share summaries and project context through a dashboard. Only what someone chooses to Send leaves their computer." },
+      { title: "Automatic Day Reviews", description: "Combines app activity, git commits, meetings and AI agent sessions into a written summary at the end of each day." },
+    ],
+    challenges: [
+      "Captured system and mic audio separately with ScreenCaptureKit and AVAudioEngine, then merged both transcripts by timestamp to keep speakers apart.",
+      "Kept personal data local by design, with a backend that stores only what users explicitly send.",
+      "Brought a native Swift macOS app to Windows with Electron and TypeScript while keeping settings, prompts and notes in the same format.",
+    ],
+    learnings: [
+      "Saving the raw transcript before AI generation means a failed or timed-out summary never loses a meeting.",
+      "Routing WhatsApp replies to a smaller model and trimming unused context cut the cost per reply from about $0.12 to $0.001.",
+      "Agents that act on real accounts need clear, per-action approval that shows exactly what will happen.",
+    ],
+  },
+  {
     slug: "next-hire",
     categories: ["Fullstack", "Backend"],
     title: "Next Hire",
