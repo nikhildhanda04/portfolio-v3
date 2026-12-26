@@ -27,7 +27,7 @@ export const site = {
   socials: {
     github: "https://github.com/nikhildhanda04",
     linkedin: "https://www.linkedin.com/in/nikkhildhanda/",
-    twitter: "https://x.com/nikhildhanda",
+    twitter: "https://x.com/NikkhilDhanda",
     email: "mailto:nikhildhanda84@gmail.com",
     resume: "/Nikhil_Dhanda_Resume_FullStack_Dev.pdf",
   },
